@@ -1,1 +1,4 @@
-tijdens de analyseren 
+Tijdens de analysefase hebben we als team een Team Canvas opgesteld. Dit canvas biedt ons de mogelijkheid om de vaardigheden van elk teamlid te overzien en afspraken te maken. Daarnaast hebben we ook uitgebreid gewerkt aan het definiëren van codeconventies, zodat iedereen een duidelijk beeld heeft van hoe onze code eruit moet zien. Een belangrijk aspect hiervan was het besluit om de BEM-methode te gebruiken voor het benoemen van CSS-klassen. Aanvankelijk was er wat verwarring over hoe dit precies moest worden toegepast, maar dankzij een handige uitleg die ik van Cyd kreeg, werd het voor ons allemaal veel duidelijker. Ik heb deze informatie met mijn team gedeeld en ze waren erg tevreden met de verhelderende inzichten die we verkregen hebben.
+
+![image](https://github.com/Duneyasaleh/lose-your-head-the-client-case/assets/54691201/05061365-ba53-4f04-b7ac-0ebff647a360)
+
