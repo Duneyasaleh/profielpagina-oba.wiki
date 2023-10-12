@@ -4,7 +4,7 @@ De start van ons project verliep soepel. We hebben afspraken gemaakt om elkaar d
 
 Dinsdag, 27 september:
 
-In de ontwerpfase blijven we gedijen. We hebben een duidelijke deadline vastgesteld voor wanneer het project moet worden afgerond, wat de druk opvoert, maar ons ook gefocust houdt. Wat me in het bijzonder is opgevallen, is hoe goed we feedback aan elkaar geven. Eliza, een lid van ons team, steekt er echt bovenuit als het gaat om het geven van feedback over designgerelateerde aspecten. Haar inzichten en suggesties hebben ons ontwerp naar een hoger niveau getild. Ze blijft onvermoeibaar helpen, en ze is echt een topper in ons team.
+In de ontwerpfase blijven we gedijen. We hebben een duidelijke deadline vastgesteld voor wanneer het project moet worden afgerond, wat de druk opvoert, maar ons ook gefocust houdt. Wat me in het bijzonder is opgevallen, is hoe goed we feedback aan elkaar geven. Elize teamgenoten, steekt er echt bovenuit als het gaat om het geven van feedback over designgerelateerde aspecten. Haar inzichten en suggesties hebben ons ontwerp naar een hoger niveau getild. Ze blijft onvermoeibaar helpen, en ze is echt een topper in ons team.
 
 mijn eerste design 
 
